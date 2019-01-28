@@ -3,3 +3,5 @@
 * [Real World Mocking in Swift](https://academy.realm.io/posts/tryswift-veronica-ray-real-world-mocking-swift/): what kind of mocking frameworks available for Swift? does OCMock still work for Swift? 
 
 * [EarlGrey vs KIF — Testing framework](https://medium.com/cocoaacademymag/earlgrey-vs-kif-testing-framework-783e0b3acf2f)
+
+* [Swift stroke animations](https://blog.thefuntasty.com/swift-stroke-animations-e1b864917255)
